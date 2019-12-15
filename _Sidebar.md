@@ -1,5 +1,5 @@
   * [Home](https://github.com/boaz30333/matala1/wiki)
-  * [function](https://github.com/boaz30333/matala1/wiki/interface-and-implemintion)
+  * [function](https://github.com/boaz30333/matala1/wiki/function)
     * [Monom](https://github.com/boaz30333/matala1/wiki/Monom)
     * [Polynom](https://github.com/boaz30333/matala1/wiki/Polynom)
     * [ComplexFunction](https://github.com/boaz30333/matala1/wiki/ComplexFunction)
