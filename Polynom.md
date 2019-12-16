@@ -1,1 +1,7 @@
-this class is a list of Monom class
+This class represents a general Polynom
+this class build as a list of **Monom** that stored in `hashMap`
+the 'list' connected by only tow opretion **plus(+)** and **minus(-)** 
+this class also have several methods :
+Math: multiply, add, subtract, multiply etc. and others utils methods/
+
+ 
